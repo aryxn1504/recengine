@@ -1,0 +1,5 @@
+services:
+  recengine:
+    build: .
+    ports:
+      - "8009:8009"
